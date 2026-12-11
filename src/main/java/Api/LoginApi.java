@@ -21,7 +21,7 @@ import static java.net.HttpURLConnection.HTTP_OK;
  */
 public final class LoginApi {
 
-	/** secrets.properties key holding the test user's email. */
+	/** secrets.properties key holding the test user's email.  govind */
 	private static final String USER_EMAIL_KEY = "ecom.user.email";
 
 	/** secrets.properties key holding the test user's password. */
